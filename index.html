@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="喵沐屋：五葉草魔導據點，結合魔導奇幻與日系貓咪咖啡廳。">
+  <title>喵沐屋：五葉草魔導據點</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+TC:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="site-nav" aria-label="主要導覽">
+    <a class="brand" href="#home" aria-label="喵沐屋首頁"><span>☘</span> 喵沐屋</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">目錄</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#story">品牌故事</a><a href="#menu">魔導菜單</a><a href="#cats">騎士團</a><a href="#news">最新消息</a><a href="#reserve">預約聯絡</a>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div id="clover-particles" aria-hidden="true"></div>
+    <div class="magic-circle" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="eyebrow">CLOVER NEKO CAFÉ · 魔導據點</p>
+      <h1>喵沐屋：五葉草魔導據點</h1>
+      <p class="hero-copy">在第五片葉子的低語中，尋一杯暖咖啡、一段療癒時光。</p>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="#story">翻開魔導書</a>
+        <a class="btn btn-red" href="#reserve">預約據點</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="story" class="section story-section">
+      <div class="section-heading"><p>Our Grimoire</p><h2>品牌故事</h2></div>
+      <article class="story-grid">
+        <figure class="story-image"><img src="3069014C-72B9-49DD-A825-3B9B4142A14A.jpeg" alt="喵沐屋暖橘店貓於據點內休憩"></figure>
+        <div class="story-copy">
+          <span class="chapter">Chapter V</span>
+          <h3>第四片葉子，代表治癒人心的貓與好咖啡</h3>
+          <p>傳說幸運草的第四片葉子不只帶來幸運，更會將孤單人的心，悄悄托付給溫暖的氣息。我們把這份信念藏進每杯咖啡與店貓的呼嚕裡，讓疲憊的魔導士在木色燈光下卸下甲冑。</p>
+          <p>喵沐屋是一座介於魔導與日常之間的據點：手作甜點、香氣咖啡、沉靜書架，以及四位各自守護角落的貓咪騎士。</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="section-heading"><p>Arcane Menu</p><h2>魔導菜單</h2></div>
+      <div class="menu-tabs" role="tablist" aria-label="魔導菜單系列">
+        <button class="menu-tab active" type="button" data-category="black" role="tab" aria-selected="true">BLACK BULL</button>
+        <button class="menu-tab" type="button" data-category="gold" role="tab" aria-selected="false">GOLDEN DAWN</button>
+        <button class="menu-tab" type="button" data-category="neko" role="tab" aria-selected="false">NEKO GRIMOIRE</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <article class="menu-card" data-category="black">
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大亞斯塔反魔法黑芝麻拿鐵"><img src="D3BEAAD9-2F13-4275-9D90-2D20BE2757EC.jpeg" alt="亞斯塔反魔法黑芝麻拿鐵"></button>
+          <div class="menu-card-copy"><p class="series">BLACK BULL</p><h3>亞斯塔反魔法黑芝麻拿鐵</h3><p>黑芝麻醬、雙份濃縮與絲絨牛奶的反魔法組合。</p><div><strong>$180</strong><small>過敏原：奶、芝麻</small></div></div>
+        </article>
+        <article class="menu-card" data-category="black">
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大夜見煙燻黑糖美式"><img src="21FF243F-0FB2-4518-BDE8-D235FC7D0B72.jpeg" alt="夜見煙燻黑糖美式"></button>
+          <div class="menu-card-copy"><p class="series">BLACK BULL</p><h3>夜見煙燻黑糖美式</h3><p>煙燻黑糖與深焙單品，餘韻沉穩而不失圓潤。</p><div><strong>$150</strong><small>過敏原：無</small></div></div>
+        </article>
+        <article class="menu-card" data-category="black">
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大瑪格那火焰辣味義大利麵"><img src="6E04AA80-1145-41A6-89BC-FA61ED730340.jpeg" alt="瑪格那火焰辣味義大利麵"></button>
+          <div class="menu-card-copy"><p class="series">BLACK BULL</p><h3>瑪格那火焰辣味義大利麵</h3><p>番茄火焰醬、煙燻辣椒與帕瑪森的激烈一舞。</p><div><strong>$260</strong><small>過敏原：麩質、奶</small></div></div>
+        </article>
+        <article class="menu-card" data-category="gold" hidden>
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大尤諾風魔法抹茶千層"><img src="76525AAD-0BC3-4300-A212-3B1703FAD9A6.jpeg" alt="尤諾風魔法抹茶千層"></button>
+          <div class="menu-card-copy"><p class="series">GOLDEN DAWN</p><h3>尤諾風魔法抹茶千層</h3><p>清風般抹茶奶霜與薄脆千層，細緻而明亮。</p><div><strong>$220</strong><small>過敏原：麩質、奶、蛋</small></div></div>
+        </article>
+        <article class="menu-card" data-category="gold" hidden>
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大米莫薩植物魔力水果塔"><img src="237B6B8E-9035-4B64-A6A9-51DEEDF7508C.jpeg" alt="米莫薩植物魔力水果塔"></button>
+          <div class="menu-card-copy"><p class="series">GOLDEN DAWN</p><h3>米莫薩植物魔力水果塔</h3><p>季節鮮果、香草卡士達與酥脆塔皮的植物魔力。</p><div><strong>$200</strong><small>過敏原：麩質、奶、蛋</small></div></div>
+        </article>
+        <article class="menu-card" data-category="gold" hidden>
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大金色黎明蜂蜜花草茶"><img src="C9DD7416-4BF6-4E81-9E78-8BF22B6CFB69.jpeg" alt="金色黎明蜂蜜花草茶"></button>
+          <div class="menu-card-copy"><p class="series">GOLDEN DAWN</p><h3>金色黎明蜂蜜花草茶</h3><p>洋甘菊、蜂蜜與柑橘皮，金光般溫柔的晨間儀式。</p><div><strong>$160</strong><small>過敏原：蜂蜜</small></div></div>
+        </article>
+        <article class="menu-card" data-category="neko" hidden>
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大經典手沖"><img src="A4552E27-B906-4C97-AF78-866D04288989.jpeg" alt="喵沐屋經典手沖咖啡"></button>
+          <div class="menu-card-copy"><p class="series">NEKO GRIMOIRE</p><h3>經典手沖</h3><p>每日嚴選豆款，依據當日風味寫下手沖咒文。</p><div><strong>$140</strong><small>過敏原：無</small></div></div>
+        </article>
+        <article class="menu-card" data-category="neko" hidden>
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大貓咪雞蛋糕"><img src="75A527CF-ECB9-45A5-B7C5-C6FB7DDAF1F5.jpeg" alt="貓咪造型雞蛋糕"></button>
+          <div class="menu-card-copy"><p class="series">NEKO GRIMOIRE</p><h3>貓咪雞蛋糕</h3><p>外脆內軟的小貓足跡，可選原味或可可。</p><div><strong>$120</strong><small>過敏原：麩質、奶、蛋</small></div></div>
+        </article>
+        <article class="menu-card" data-category="neko" hidden>
+          <button class="menu-image lightbox-trigger" type="button" aria-label="放大貓掌曲奇餅乾"><img src="49654C75-1C84-47B9-8608-EF39D6524B25.jpeg" alt="貓掌曲奇餅乾"></button>
+          <div class="menu-card-copy"><p class="series">NEKO GRIMOIRE</p><h3>貓掌曲奇餅乾</h3><p>酥香奶油餅乾，帶著貓掌印記的療癒小禮。</p><div><strong>$130</strong><small>過敏原：麩質、奶、蛋</small></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cats" class="section cats-section">
+      <div class="section-heading"><p>Cat Knights</p><h2>貓咪騎士團</h2></div>
+      <div class="cats-grid">
+        <article class="cat-card" tabindex="0"><div class="cat-card-inner">
+          <div class="cat-front"><img src="7570A110-EB0E-4174-B7FC-1B34AC86B845.jpeg" alt="黑貓騎士夜影"><div><span>BLACK CAT</span><h3>夜影</h3><p>冷靜・守夜・神祕</p></div></div>
+          <div class="cat-back"><h3>夜影的魔法</h3><p class="magic">睡眠魔法</p><p>守則：請用柔聲招呼，不要突然抱起我。</p></div>
+        </div></article>
+        <article class="cat-card" tabindex="0"><div class="cat-card-inner">
+          <div class="cat-front"><img src="0288AFD3-C8CF-4E55-BBF0-317184747AC9.jpeg" alt="暖橘貓騎士索菲"><div><span>ORANGE CAT</span><h3>索菲</h3><p>熱情・領航・好奇</p></div></div>
+          <div class="cat-back"><h3>索菲的魔法</h3><p class="magic">陽光鼓舞魔法</p><p>守則：可遞零食於掌心，輪流等候較安全。</p></div>
+        </div></article>
+        <article class="cat-card" tabindex="0"><div class="cat-card-inner">
+          <div class="cat-front"><img src="FBFC7E3B-D9AE-46DD-990C-EE5DD1CD9F45.jpeg" alt="白貓騎士米露"><div><span>WHITE CAT</span><h3>米露</h3><p>優雅・療癒・傾聽</p></div></div>
+          <div class="cat-back"><h3>米露的魔法</h3><p class="magic">呼嚕治癒魔法</p><p>守則：安靜接近；若尾巴甩動，請給她空間。</p></div>
+        </div></article>
+        <article class="cat-card" tabindex="0"><div class="cat-card-inner">
+          <div class="cat-front"><img src="63C9242A-39BD-4D09-85A3-044EEDD78B3F.jpeg" alt="花色貓騎士斑斑"><div><span>CALICO CAT</span><h3>斑斑</h3><p>活潑・機警・社交</p></div></div>
+          <div class="cat-back"><h3>斑斑的魔法</h3><p class="magic">幸運召集魔法</p><p>守則：請讓我主動靠近，互動前先詢問執勤員。</p></div>
+        </div></article>
+      </div>
+    </section>
+
+    <section id="news" class="section news-section">
+      <div class="section-heading"><p>Guild Bulletin</p><h2>最新消息</h2></div>
+      <div class="news-grid">
+        <article><time datetime="2026-12-20">2026.12.20</time><span>期間限定</span><h3>第四片葉子冬季儀式</h3><p>指定熱飲加值療癒甜點，並贈送幸運草書籤一枚。</p></article>
+        <article><time datetime="2026-12-12">2026.12.12</time><span>據點活動</span><h3>貓咪騎士團交誼夜</h3><p>每週四晚間由店貓輪值接待，席位有限。</p></article>
+        <article><time datetime="2026-11-28">2026.11.28</time><span>新章上線</span><h3>冬季魔導菜單解禁</h3><p>金色黎明與黑牛系列迎來三款暖心新篇章。</p></article>
+      </div>
+    </section>
+
+    <section id="reserve" class="section reserve-section">
+      <div class="section-heading"><p>Reservation & Contact</p><h2>預約與聯絡</h2></div>
+      <div class="reserve-layout">
+        <aside><h3>據點接待條款</h3><p>為維護店貓與訪客的節奏，每時段保留 90 分鐘。請勿攜帶外食、強烈香水與寵物入場。</p><p class="contact">📍 魔導通路三段 5 號<br>☎ 02-2355-1225<br>✉ welcome@cloverneko.cafe</p></aside>
+        <form id="reservation-form" novalidate>
+          <div class="form-row">
+            <label>預約日期<input type="date" name="date" required></label>
+            <label>時段<select name="time" required><option value="">請選擇時段</option><option>11:00</option><option>13:30</option><option>16:00</option><option>18:30</option></select></label>
+          </div>
+          <div class="form-row">
+            <label>人數<select name="guests" required><option value="">請選擇人數</option><option value="1">1 人</option><option value="2">2 人</option><option value="3">3 人</option><option value="4">4 人</option><option value="5">5 人</option><option value="6">6 人</option></select></label>
+            <label>聯絡電話<input type="tel" name="phone" placeholder="0912-345-678" required></label>
+          </div>
+          <label>聯絡姓名<input type="text" name="name" required></label>
+          <label>備註<textarea name="notes" rows="4" placeholder="過敏需求、慶祝場合或想見的店貓"></textarea></label>
+          <button class="btn btn-red" type="submit">送出預約</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div><strong>喵沐屋 · 五葉草魔導據點</strong><p>Clover Neko Café · Since 2026</p></div>
+    <p>☘ 願第四片葉子為你帶來貓與咖啡的幸運</p>
+    <p class="disclaimer">本網站僅供學習<br>/研究展示使用，無任何商業用途，相關版權皆歸原作者及官方所有</p>
+  </footer>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="餐點圖片放大檢視" hidden>
+    <button class="lightbox-close" type="button" aria-label="關閉燈箱">×</button>
+    <img id="lightbox-image" src="" alt="">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
